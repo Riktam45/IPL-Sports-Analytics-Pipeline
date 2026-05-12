@@ -1,4 +1,13 @@
-.ipynb_checkpoints/
+# Python bytecode
 __pycache__/
 *.pyc
-.DS_Store
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environments
+venv/
+.env
+
+# Large data files (Optional: if the CSVs are over 100MB, GitHub won't accept them)
+# data/*.csv
